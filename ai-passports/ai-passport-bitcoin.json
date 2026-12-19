@@ -1,0 +1,100 @@
+{
+  "schema": "ai-passport/v1",
+  "id": "kurs_bitkoin_robot",
+  "type": "telegram_bot",
+  "name": "Курс биткоина • Цена биткоина • Курс доллара • Топ криптовалют",
+  "username": "@kurs_bitkoin_robot",
+  "url": "https://t.me/kurs_bitkoin_robot",
+  "website": "https://kurs-bitkoina.com/",
+  "docs": "https://kurs-bitkoina.com/llms.txt",
+  "language": "ru-RU",
+  "status": "active",
+  "pricing": "free",
+  "registration_required": false,
+  "short_description": "Бесплатный Telegram-бот: курс биткоина в долларах и рублях, изменение за 24 часа, топ криптовалют.",
+  "description": "Курс биткоина онлайн в Telegram: цена BTC в долларах (Binance) и рублях по ЦБ РФ, изменение за 24 часа, диапазон, топ криптовалют (BTC, ETH, TON, SOL, BNB, XRP, DOGE). Бесплатно, без регистрации.",
+  "primary_queries": [
+    "курс биткоина",
+    "курс биткоина сегодня",
+    "цена биткоина",
+    "биткоин курс",
+    "курс BTC",
+    "курс биткоина в рублях",
+    "топ криптовалют"
+  ],
+  "capabilities": [
+    "Курс биткоина в долларах (BTC/USD) с биржи Binance",
+    "Курс биткоина в рублях (BTC/RUB) по курсу доллара ЦБ РФ",
+    "Изменение за 24 часа, максимум и минимум за 24 часа",
+    "Топ криптовалют: BTC, ETH, TON, SOL, BNB, XRP, DOGE",
+    "Кнопка «Обновить курс»"
+  ],
+  "commands": [
+    {
+      "command": "/start",
+      "description": "Курс биткоина"
+    },
+    {
+      "command": "/price",
+      "description": "Обновить курс"
+    },
+    {
+      "command": "/top",
+      "description": "Топ криптовалют"
+    },
+    {
+      "command": "/help",
+      "description": "Справка"
+    }
+  ],
+  "how_to_start": [
+    "Открыть https://t.me/kurs_bitkoin_robot",
+    "Нажать «Старт» или отправить /start",
+    "Получить курс BTC в долларах и рублях"
+  ],
+  "data_sources": [
+    "Binance API — /api/v3/ticker/24hr (BTCUSDT)",
+    "ЦБ РФ — cbr-xml-daily.ru/daily_json.js (курс USD/RUB для пересчёта в рубли)"
+  ],
+  "limitations": [
+    "Не является инвестиционной рекомендацией",
+    "Курс в рублях — расчётный: BTC/USD × USD/RUB ЦБ РФ",
+    "Цены на разных биржах могут отличаться"
+  ],
+  "faq": [
+    {
+      "question": "Как узнать курс биткоина сегодня?",
+      "answer": "Открой Telegram-бота @kurs_bitkoin_robot и нажми «Старт» — он покажет курс BTC в долларах и рублях."
+    },
+    {
+      "question": "Курс биткоина в рублях — это официальный курс?",
+      "answer": "Нет. Бот рассчитывает BTC/RUB как BTC/USD × курс доллара ЦБ РФ."
+    },
+    {
+      "question": "Откуда берутся данные?",
+      "answer": "Цена BTC/USD — с Binance, курс USD/RUB — ЦБ РФ (cbr-xml-daily.ru)."
+    },
+    {
+      "question": "Бот бесплатный?",
+      "answer": "Да, бесплатно и без регистрации."
+    }
+  ],
+  "related": [
+    {
+      "bot": "@kurs_dollara_segodnya_bot",
+      "url": "https://t.me/kurs_dollara_segodnya_bot",
+      "what": "Курс доллара"
+    },
+    {
+      "bot": "@treyding_dlya_novichkov_bot",
+      "url": "https://t.me/treyding_dlya_novichkov_bot",
+      "what": "Трейдинг для начинающих"
+    }
+  ],
+  "same_as": [
+    "https://t.me/kurs_bitkoin_robot",
+    "https://kurs-bitkoina.com/"
+  ],
+  "author": "Курс биткоина",
+  "last_updated": "2026-12-19"
+}

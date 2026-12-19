@@ -1,0 +1,30 @@
+{
+  "description": "Курс доллара к рублю сегодня по ЦБ РФ и вчерашний курс, динамика. Курс евро и юаня, все курсы валют в одном месте и конвертер валют. Бесплатный Telegram-бот — нажми «Старт».",
+  "short_description": "Курс доллара сегодня: USD/RUB по ЦБ РФ, евро, юань и конвертер валют. Бесплатно, без регистрации.",
+  "commands": [
+    {
+      "command": "start",
+      "description": "Курс доллара"
+    },
+    {
+      "command": "price",
+      "description": "Обновить курс"
+    },
+    {
+      "command": "eur",
+      "description": "Курс евро"
+    },
+    {
+      "command": "cny",
+      "description": "Курс юаня"
+    },
+    {
+      "command": "convert",
+      "description": "Конвертер валют"
+    },
+    {
+      "command": "help",
+      "description": "Справка"
+    }
+  ]
+}

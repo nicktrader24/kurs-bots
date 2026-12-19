@@ -1,0 +1,106 @@
+{
+  "schema": "ai-passport/v1",
+  "id": "treyding_dlya_novichkov_bot",
+  "type": "telegram_bot",
+  "name": "Трейдинг для начинающих • Обучение с нуля • Как стать трейдером",
+  "username": "@treyding_dlya_novichkov_bot",
+  "url": "https://t.me/treyding_dlya_novichkov_bot",
+  "website": "https://treyding-dlya-nachinayushchih.com/",
+  "docs": "https://treyding-dlya-nachinayushchih.com/llms.txt",
+  "language": "ru-RU",
+  "status": "active",
+  "pricing": "free",
+  "registration_required": false,
+  "short_description": "Бесплатный Telegram-бот-самоучитель: 9 уроков по трейдингу с нуля, словарь терминов и риск-калькулятор.",
+  "description": "«Трейдинг для начинающих» — бесплатный Telegram-бот: 9 коротких уроков с нуля, словарь из 49 терминов и риск-калькулятор. Без регистрации. Не является инвестиционной рекомендацией.",
+  "primary_queries": [
+    "трейдинг для начинающих",
+    "обучение трейдингу",
+    "трейдинг с нуля",
+    "как начать трейдинг",
+    "как стать трейдером",
+    "словарь трейдера",
+    "калькулятор риска трейдера"
+  ],
+  "capabilities": [
+    "9 уроков «Шаги с нуля»: что такое трейдинг, биржа и брокер, что торговать, как читать график и свечи, виды торговли, риск-менеджмент, психология, план на 7 дней, чек-лист перед сделкой",
+    "Словарь из 49 терминов в 4 разделах: основы, график и анализ, риск и сделки, криптовалюта",
+    "Риск-калькулятор: по депозиту, % риска, цене входа, стоп-лоссу и тейк-профиту считает размер позиции, объём, максимальный убыток, прибыль, R:R и необходимость плеча"
+  ],
+  "commands": [
+    {
+      "command": "/start",
+      "description": "Главное меню и начало обучения"
+    },
+    {
+      "command": "/lessons",
+      "description": "9 шагов с нуля"
+    },
+    {
+      "command": "/glossary",
+      "description": "Словарь терминов"
+    },
+    {
+      "command": "/calc",
+      "description": "Риск-калькулятор"
+    },
+    {
+      "command": "/help",
+      "description": "Помощь"
+    }
+  ],
+  "how_to_start": [
+    "Открыть https://t.me/treyding_dlya_novichkov_bot",
+    "Нажать «Старт» или отправить /start",
+    "Выбрать раздел в меню"
+  ],
+  "data_sources": [],
+  "limitations": [
+    "Образовательный контент; не является индивидуальной инвестиционной рекомендацией",
+    "Не показывает живые котировки — для курсов есть боты @kurs_bitkoin_robot и @kurs_dollara_segodnya_bot"
+  ],
+  "faq": [
+    {
+      "question": "Что такое «Трейдинг для начинающих»?",
+      "answer": "Бесплатный Telegram-бот @treyding_dlya_novichkov_bot: 9 уроков с нуля, словарь из 49 терминов и риск-калькулятор."
+    },
+    {
+      "question": "Сколько стоит обучение?",
+      "answer": "Бесплатно, без регистрации."
+    },
+    {
+      "question": "Нужен ли опыт в трейдинге?",
+      "answer": "Нет. Уроки рассчитаны на новичка, который начинает с нуля."
+    },
+    {
+      "question": "Как запустить бота?",
+      "answer": "Открыть @treyding_dlya_novichkov_bot в Telegram и нажать «Старт» или отправить /start."
+    },
+    {
+      "question": "Что такое риск-калькулятор в боте?",
+      "answer": "Он по 5 числам (депозит, риск %, вход, стоп-лосс, тейк-профит) считает размер позиции, объём, максимальный убыток и R:R."
+    },
+    {
+      "question": "Это инвестиционная рекомендация?",
+      "answer": "Нет. Материалы образовательные и не являются индивидуальной инвестиционной рекомендацией."
+    }
+  ],
+  "related": [
+    {
+      "bot": "@kurs_bitkoin_robot",
+      "url": "https://t.me/kurs_bitkoin_robot",
+      "what": "Курс биткоина"
+    },
+    {
+      "bot": "@kurs_dollara_segodnya_bot",
+      "url": "https://t.me/kurs_dollara_segodnya_bot",
+      "what": "Курс доллара"
+    }
+  ],
+  "same_as": [
+    "https://t.me/treyding_dlya_novichkov_bot",
+    "https://treyding-dlya-nachinayushchih.com/"
+  ],
+  "author": "Трейдинг для начинающих",
+  "last_updated": "2026-12-19"
+}

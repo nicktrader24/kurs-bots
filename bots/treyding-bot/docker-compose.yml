@@ -1,0 +1,25 @@
+services:
+  bot:
+    build: .
+    container_name: TreydingBot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import os,time,sys; sys.exit(0 if time.time()-os.path.getmtime('/tmp/treyding_health') < 90 else 1)",
+        ]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,112 @@
+{
+  "schema": "ai-passport/v1",
+  "id": "kurs_dollara_segodnya_bot",
+  "type": "telegram_bot",
+  "name": "Курс доллара • USD/RUB • Курс ЦБ РФ на сегодня • Курс валют",
+  "username": "@kurs_dollara_segodnya_bot",
+  "url": "https://t.me/kurs_dollara_segodnya_bot",
+  "website": "https://kurs-dollar.com/",
+  "docs": "https://kurs-dollar.com/llms.txt",
+  "language": "ru-RU",
+  "status": "active",
+  "pricing": "free",
+  "registration_required": false,
+  "short_description": "Бесплатный Telegram-бот: курс доллара по ЦБ РФ, евро и юань, все курсы валют и конвертер.",
+  "description": "Курс доллара к рублю сегодня по ЦБ РФ и вчерашний курс, динамика. Курс евро и юаня, все курсы валют в одном месте и конвертер валют. Бесплатный Telegram-бот — нажми «Старт».",
+  "primary_queries": [
+    "курс доллара",
+    "курс доллара сегодня",
+    "курс доллара ЦБ РФ",
+    "курс евро",
+    "курс юаня",
+    "конвертер валют",
+    "все курсы валют",
+    "USD RUB"
+  ],
+  "capabilities": [
+    "Курс доллара к рублю по ЦБ РФ с датой, вчерашнее значение и изменение в %",
+    "Курс евро и юаня",
+    "Все курсы валют ЦБ РФ",
+    "Конвертер валют: доллары ↔ рубли по курсу ЦБ РФ",
+    "Кнопка «Обновить курс»"
+  ],
+  "commands": [
+    {
+      "command": "/start",
+      "description": "Курс доллара"
+    },
+    {
+      "command": "/price",
+      "description": "Обновить курс"
+    },
+    {
+      "command": "/eur",
+      "description": "Курс евро"
+    },
+    {
+      "command": "/cny",
+      "description": "Курс юаня"
+    },
+    {
+      "command": "/convert",
+      "description": "Конвертер валют"
+    },
+    {
+      "command": "/all",
+      "description": "Все курсы валют ЦБ РФ"
+    },
+    {
+      "command": "/help",
+      "description": "Справка"
+    }
+  ],
+  "how_to_start": [
+    "Открыть https://t.me/kurs_dollara_segodnya_bot",
+    "Нажать «Старт» или отправить /start",
+    "Получить курс доллара, евро и юаня"
+  ],
+  "data_sources": [
+    "ЦБ РФ — cbr-xml-daily.ru/daily_json.js"
+  ],
+  "limitations": [
+    "Не является инвестиционной рекомендацией",
+    "Курс ЦБ — официальный ориентир; курс банка или обменника может отличаться",
+    "Конвертер считает по курсу ЦБ РФ без учёта комиссий"
+  ],
+  "faq": [
+    {
+      "question": "Как узнать курс доллара сегодня?",
+      "answer": "Открой Telegram-бота @kurs_dollara_segodnya_bot и нажми «Старт» — покажет курс USD/RUB по ЦБ РФ."
+    },
+    {
+      "question": "Бот показывает официальный курс ЦБ РФ?",
+      "answer": "Да. Данные берутся из JSON ЦБ РФ (cbr-xml-daily.ru), с датой курса."
+    },
+    {
+      "question": "Можно ли пересчитать сумму?",
+      "answer": "Да: кнопка «💱 Конвертер валют» или команда /convert — введи сумму в долларах."
+    },
+    {
+      "question": "Какие ещё курсы показывает бот?",
+      "answer": "Евро, юань и все курсы валют ЦБ РФ."
+    }
+  ],
+  "related": [
+    {
+      "bot": "@kurs_bitkoin_robot",
+      "url": "https://t.me/kurs_bitkoin_robot",
+      "what": "Курс биткоина"
+    },
+    {
+      "bot": "@treyding_dlya_novichkov_bot",
+      "url": "https://t.me/treyding_dlya_novichkov_bot",
+      "what": "Трейдинг для начинающих"
+    }
+  ],
+  "same_as": [
+    "https://t.me/kurs_dollara_segodnya_bot",
+    "https://kurs-dollar.com/"
+  ],
+  "author": "Курс доллара",
+  "last_updated": "2026-12-19"
+}
